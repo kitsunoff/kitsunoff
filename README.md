@@ -134,6 +134,7 @@ The stats card just rate-limited itself into oblivion.<br/>
 | 🗓️ | Talk | Deck |
 | --- | --- | --- |
 | 2026 | **NixOS instead of Talos** — declarative bare-metal Kubernetes nodes with NixOS 🇷🇺 | [slides](https://github.com/kitsunoff/nixos-for-kubernetes) `Slidev` |
+| 2026 | **NixOS as KubernetesOS** — the ideal OS for bare-metal Kubernetes, with a live demo · *NixOS KZ Unconf'26*, the first NixOS & DevOps unconference in Kazakhstan 🇰🇿 | [slides](https://github.com/kitsunoff/nixos-for-kubernetes/tree/main/kz) `Slidev` |
 
 ---
 
@@ -149,7 +150,7 @@ The stats card just rate-limited itself into oblivion.<br/>
 
 </div>
 
-I spend most days deep in **Cozystack** — a Free & Open Source PaaS for running VMs, managed Kubernetes, and DBaaS on bare metal. The rest goes into **NixOS as a Kubernetes node OS**: `nixcluster` for bootstrap, `NIO` for day-2, and a talk to argue about it. Occasional `nixpkgs`, Talos tooling and WASM rabbit holes. 🐇
+I spend most days deep in **Cozystack** — a Free & Open Source PaaS for running VMs, managed Kubernetes, and DBaaS on bare metal. The rest goes into **NixOS as a Kubernetes node OS**: `nixcluster` for bootstrap, `NIO` for day-2, and talks to argue about it (now with a 🇰🇿 stamp). Occasional `nixpkgs`, Talos tooling and WASM rabbit holes. 🐇
 
 ---
 
