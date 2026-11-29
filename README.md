@@ -121,6 +121,8 @@ The stats card just rate-limited itself into oblivion.<br/>
 | ☸️ [**n8n-node-kubernetes-api**](https://github.com/kitsunoff/n8n-node-kubernetes-api) | OpenAPI-driven Kubernetes node for n8n automation | `JavaScript` [![stars](https://img.shields.io/github/stars/kitsunoff/n8n-node-kubernetes-api?style=flat-square&label=&color=8b5cf6&labelColor=1a1b27)](https://github.com/kitsunoff/n8n-node-kubernetes-api/stargazers) |
 | 🖥️ [**system-manager**](https://github.com/kitsunoff/system-manager) | NixOS modules on *any* Linux — Nix sneaks in everywhere | `Nix` [![stars](https://img.shields.io/github/stars/kitsunoff/system-manager?style=flat-square&label=&color=8b5cf6&labelColor=1a1b27)](https://github.com/kitsunoff/system-manager/stargazers) |
 | 🐚 [**shell-apiserver**](https://github.com/kitsunoff/shell-apiserver) | A K8s Aggregated API Server where CRUD = shell scripts. Cursed. Works. | `Go` |
+| 📂 [**awesome-json2dir**](https://github.com/kitsunoff/awesome-json2dir) | One JSON object in, one directory tree out — 170+ json2dir ports (yes, Brainfuck and Malbolge too), plus an RFC and a conformance suite | `Awesome list` [![stars](https://img.shields.io/github/stars/kitsunoff/awesome-json2dir?style=flat-square&label=&color=8b5cf6&labelColor=1a1b27)](https://github.com/kitsunoff/awesome-json2dir/stargazers) |
+| 🔫 [**privatewar**](https://github.com/kitsunoff/privatewar) | CoD-style matches against living bots for Garry's Mod, built to be playable on the Steam Deck | `Lua` [![stars](https://img.shields.io/github/stars/kitsunoff/privatewar?style=flat-square&label=&color=8b5cf6&labelColor=1a1b27)](https://github.com/kitsunoff/privatewar/stargazers) |
 | 🎵 [**yandex-music-lidarr**](https://github.com/kitsunoff/yandex-music-lidarr) · [**youtube-music-lidarr**](https://github.com/kitsunoff/youtube-music-lidarr) | Hi-Res FLAC indexer for Lidarr w/ on-the-fly AES-CTR decryption, plus its YouTube Music sibling | `C#` [![stars](https://img.shields.io/github/stars/kitsunoff/yandex-music-lidarr?style=flat-square&label=&color=8b5cf6&labelColor=1a1b27)](https://github.com/kitsunoff/yandex-music-lidarr/stargazers) |
 | 🧩 [**wasmtime-dotnet** `component-model`](https://github.com/kitsunoff/wasmtime-dotnet/tree/component-model) | WASI 0.2 host bindings + Roslyn source-gen from WIT, aimed upstream | `C#` |
 | 🍎 [**Nix**](https://github.com/kitsunoff/Nix) | My machines as code — macOS *and* a Steam Deck, dendritic pattern + flake-parts | `Nix` [![stars](https://img.shields.io/github/stars/kitsunoff/Nix?style=flat-square&label=&color=8b5cf6&labelColor=1a1b27)](https://github.com/kitsunoff/Nix/stargazers) |
@@ -132,6 +134,7 @@ The stats card just rate-limited itself into oblivion.<br/>
 | 🗓️ | Talk | Deck |
 | --- | --- | --- |
 | 2026 | **NixOS instead of Talos** — declarative bare-metal Kubernetes nodes with NixOS 🇷🇺 | [slides](https://github.com/kitsunoff/nixos-for-kubernetes) `Slidev` |
+| 2026 | **NixOS as KubernetesOS** — the ideal OS for bare-metal Kubernetes, with a live demo · *NixOS KZ Unconf'26*, the first NixOS & DevOps unconference in Kazakhstan 🇰🇿 | [slides](https://github.com/kitsunoff/nixos-for-kubernetes/tree/main/kz) `Slidev` |
 
 ---
 
@@ -147,7 +150,7 @@ The stats card just rate-limited itself into oblivion.<br/>
 
 </div>
 
-I spend most days deep in **Cozystack** — a Free & Open Source PaaS for running VMs, managed Kubernetes, and DBaaS on bare metal. The rest goes into **NixOS as a Kubernetes node OS**: `nixcluster` for bootstrap, `NIO` for day-2, and a talk to argue about it. Occasional `nixpkgs`, Talos tooling and WASM rabbit holes. 🐇
+I spend most days deep in **Cozystack** — a Free & Open Source PaaS for running VMs, managed Kubernetes, and DBaaS on bare metal. The rest goes into **NixOS as a Kubernetes node OS**: `nixcluster` for bootstrap, `NIO` for day-2, and talks to argue about it (now with a 🇰🇿 stamp). Occasional `nixpkgs`, Talos tooling and WASM rabbit holes. 🐇
 
 ---
 
