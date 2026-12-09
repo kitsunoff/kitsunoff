@@ -131,8 +131,9 @@ The stats card just rate-limited itself into oblivion.<br/>
 
 ## 🎤 Talks
 
-| 🗓️ | Talk | Deck |
+| 🗓️ | Talk | Resources |
 | --- | --- | --- |
+| 2025 | **You don't need containers — you need services** — from manually creating VMs and containers to services at the push of a button · *Homelab Meetup ’25* 🇷🇺 | [video](https://youtu.be/eEd4P_hwlcI) |
 | 2026 | **NixOS instead of Talos** — declarative bare-metal Kubernetes nodes with NixOS 🇷🇺 | [slides](https://github.com/kitsunoff/nixos-for-kubernetes) `Slidev` |
 | 2026 | **NixOS as KubernetesOS** — the ideal OS for bare-metal Kubernetes, with a live demo · *NixOS KZ Unconf'26*, the first NixOS & DevOps unconference in Kazakhstan 🇰🇿 | [slides](https://github.com/kitsunoff/nixos-for-kubernetes/tree/main/kz) `Slidev` |
 
